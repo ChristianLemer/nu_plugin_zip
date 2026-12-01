@@ -148,7 +148,7 @@ jobs:
       # the binary it leaves behind is loaded into the Nushell it claims to
       # target. This runs on every host in the matrix: Windows and macOS are
       # where a break hides until a colleague reports it.
-      - uses: hustcer/setup-nu@eacad52a4634c4f8d17a94916f93be6856861b9c # v3.29
+      - uses: hustcer/setup-nu@1b8faed9a8ff673c8ce0beae243e0b72d0787241 # v3.30
         with:
           version: ${{ steps.nu.outputs.version }}
 
@@ -206,7 +206,7 @@ jobs:
 
       - name: Create release
         if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
         with:
           generate_release_notes: true
           prerelease: ${{ steps.rel.outputs.prerelease }}
